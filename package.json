@@ -1,0 +1,11 @@
+{
+  "name": "val-town-mcp-migration",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "check": "node check.mjs", "compare": "node compare.mjs" },
+  "dependencies": {
+    "@modelcontextprotocol/client": "2.4.0",
+    "@modelcontextprotocol/sdk": "1.32.2"
+  }
+}
