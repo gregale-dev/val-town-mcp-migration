@@ -11,7 +11,7 @@ git -C ../mcp-server-node checkout 2d7a93e30de5afd429f423328742b97ad90e2550
 node smoke.mjs ../mcp-server-node
 ```
 
-To migrate your own server, adapt the expected tool name, schemas, and arguments in `check.mjs` and the expected tool name in `compare.mjs`. Pick a harmless call with a deterministic response. See the [migration guide](https://gregale.dev/articles/migrate-val-town-mcp-server-to-gregale) for the staging and cutover order. Compare the old endpoint and a directly addressed candidate before switching any caller:
+To migrate your own server, adapt the expected tool name, schemas, and arguments in `check.mjs` and the expected tool name in `compare.mjs`. Pick a harmless call with a deterministic response. See [Host an MCP server on Gregale](https://gregale.dev/docs/mcp-hosting) to deploy the candidate. Compare the old endpoint and a directly addressed candidate before switching any caller:
 
 ```sh
 npm run --silent check -- "$OLD_MCP_URL" > old.json
